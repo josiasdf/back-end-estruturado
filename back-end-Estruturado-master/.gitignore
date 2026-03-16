@@ -1,0 +1,14 @@
+# Pasta de dependências (muito pesada)
+node_modules/
+
+# Arquivo com suas senhas do rym_db (SEGURANÇA!)
+.env
+
+# Logs de erro
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Pastas de build/dist
+dist/
+build/
